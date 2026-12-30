@@ -1,71 +1,19 @@
-<img src="https://user-images.githubusercontent.com/74038190/212749447-bfb7e725-6987-49d9-ae85-2015e3e7cc41.gif" width="75%">
+<div align="center"><a href="https://sakshamxcode.github.io/"><picture><source media="(max-width: 767px) and (prefers-reduced-motion: reduce)" srcset="assets/stage-phone-still.webp"><source media="(max-width: 767px)" srcset="assets/stage-phone.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/stage-still.webp"><img src="assets/stage.webp" width="100%" align="top" alt="Saksham Singh, full-stack and AI developer. I build tools that teach you, listen to you and check the work. A 3D toy of him dances along the bottom, gets bored, picks up a red jelly and throws it at you: it covers the picture and slides off slowly. Then he throws a hammer, the glass cracks and everything buzzes red. Click, and he does this to your whole screen."></picture></a></div>
 
-<h1> Hi Nerds <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="24">, I'm Saksham Singh</h1>
-<br/> 
+<details><summary>The plain version</summary>
 
-## 👨🏻‍💻About me
+**Saksham Singh**, full-stack and AI developer. I build AI tools that people can use on their own.
 
-- 🔭I’m working on **brushing up my skills in Full Stack Web Development and AI integration.**
-- 🌱 I’m currently learning **Data Science and Machine Learning to have knowledge of differnet domains**
-- 👯 I’m looking to collaborate on **Projects that enhance my knowledge in Full Stack Web Development and ML and bring growth to the clients.**
-- 📫 How to reach me **sakshamsingh4848@gmail.com**
+- **[Forge](https://github.com/sakshamXcode/forge)** turns a project idea into a daily plan of lessons, building and tests, and checks your code. For people who want to finish what they start learning.
+- **[ALEX](https://github.com/sakshamXcode/alex)** is a local AI assistant for your desk, by voice or typing. For people whose AI tools are spread over too many tabs.
+- **[Troupe Lite](https://github.com/sakshamXcode/troupe-lite)** gives AI coding agents rules: plan, build, test, show proof. For people who are tired of "done" that is not done.
+- **[trAIn](https://github.com/sakshamXcode/trAIn-AI-Career-Coach)** is an AI career coach with mock interviews, resumes and coding questions ([live](https://train-ai-coach.vercel.app)).
+- **[Your Goldfish](https://your-goldfish.vercel.app)** keeps a couple's date ideas, and **[The Saksham World](https://the-saksham-world.vercel.app)** is my portfolio.
 
-## 🌐 Social:
+**Built with:** Python, FastAPI, React, Next.js, TypeScript, Redux, Tailwind, Celery, Redis, MongoDB, MySQL, Java, C++, Claude, OpenAI and Gemini APIs, RAG, evals, MCP.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white&style=for-the-badge)](https://www.linkedin.com/in/saksham-singh-a00158272/)
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white&style=for-the-badge)](https://instagram.com/mera_sakshu_sakshu)
-[![Twitter](https://img.shields.io/badge/Twitter-%231DA1F2.svg?logo=Twitter&logoColor=white&style=for-the-badge)](https://x.com/SakshamSin70723)
+**Say hi:** [email](mailto:sakshamsingh4848@gmail.com) · [LinkedIn](https://www.linkedin.com/in/saksham-singh-a00158272/) · [X](https://x.com/SakshamSin70723)
 
+</details>
 
-## 💻 Tech Stack:
-
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript)
-![TypeScript](https://img.shields.io/badge/typescript-%23323330.svg?style=for-the-badge&logo=typescript)
-
-![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
-![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#05BDBA)
-
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![React Query](https://img.shields.io/badge/-React%20Query-FF4154?style=for-the-badge&logo=react%20query&logoColor=white)
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens)
-![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
-![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101)
-![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white)
-
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/mysql-%2300000f.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white) 
-
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) 
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) 
-![Figma](https://img.shields.io/badge/figma-black.svg?style=for-the-badge&logo=figma&logoColor=pink)
-![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
-
-## 📊 LeetCode Statistics:
-
-![LeetCode Stats](https://leetcard.jacoblin.cool/Sakshu_03?theme=chartreuse&font=VT323)
-
-## 📊 GitHub Statistics:
-
-![Github Trophies](https://github-profile-trophy.vercel.app/?username=sakshamXcode&theme=dark_dimmed&no-frame=false&no-bg=true&margin-w=5&row=1)
-
-<!-- ![Github Stats](https://github-readme-stats.vercel.app/api?username=sakshamXcode&theme=gotham&hide_border=false&include_all_commits=true&count_private=true) -->
-
-<!-- ![Github streaks](https://github-readme-streak-stats.herokuapp.com/?user=sakshamXcode&theme=gotham&hide_border=false) -->
-
-![Github Readme languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sakshamXcode&theme=gotham&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
-
-![Github Activit Graph](https://github-readme-activity-graph.vercel.app/graph?username=sakshamXcode&theme=react-dark)
-
-![Github Contributed Repo](https://github-contributor-stats.vercel.app/api?username=sakshamXcode&limit=5&theme=react&combine_all_yearly_contributions=true)
+<div align="center"><a href="#forge"><picture><source media="(max-width: 767px)" srcset="assets/pick-forge-phone.svg"><img src="assets/pick-forge.svg" width="25%" align="top" alt="Jump to Forge"></picture></a><a href="#alex"><picture><source media="(max-width: 767px)" srcset="assets/pick-alex-phone.svg"><img src="assets/pick-alex.svg" width="25%" align="top" alt="Jump to ALEX"></picture></a><a href="#troupe"><picture><source media="(max-width: 767px)" srcset="assets/pick-troupe-phone.svg"><img src="assets/pick-troupe.svg" width="25%" align="top" alt="Jump to Troupe Lite"></picture></a><a href="#train"><picture><source media="(max-width: 767px)" srcset="assets/pick-train-phone.svg"><img src="assets/pick-train.svg" width="25%" align="top" alt="Jump to trAIn"></picture></a><picture><img src="assets/gap.svg" width="100%" align="top" alt=""></picture><div id="forge"><a href="https://github.com/sakshamXcode/forge"><picture><source media="(max-width: 767px)" srcset="assets/card-forge-phone.svg"><img src="assets/card-forge.svg" width="100%" align="top" alt="Forge, a mentor that makes you finish. Use it when you keep saving tutorials but the project never gets built. Name a project and it writes a daily plan for 30, 60 or 84 days. Every day has three short lessons, one build mission and one test. It checks your code, and you unlock the next day by passing. Runs on your own Windows PC with Claude as the mentor. Open Forge."></picture></a><a href="https://github.com/sakshamXcode/forge"><picture><source media="(max-width: 767px) and (prefers-reduced-motion: reduce)" srcset="assets/forge-phone-still.webp"><source media="(max-width: 767px)" srcset="assets/forge-phone.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/forge-still.webp"><img src="assets/forge.webp" width="100%" align="top" alt="The toy lifts a hammer, strikes an anvil and a glowing chip flies at you until it fills the window. It says: Forge. Pick a project to build. It teaches you day by day until it is finished."></picture></a><picture><img src="assets/gap.svg" width="100%" align="top" alt=""></picture><picture><img src="assets/gap.svg" width="100%" align="top" alt=""></picture></div><div id="alex"><a href="https://github.com/sakshamXcode/alex"><picture><source media="(max-width: 767px)" srcset="assets/card-alex-phone.svg"><img src="assets/card-alex.svg" width="100%" align="top" alt="ALEX, an assistant that lives on your desk. Use it when your AI chats, news and running jobs are spread over ten tabs. One home screen shows weather, developer news, your AI sessions and what they cost. Talk or type; it answers with Claude, Gemini, OpenAI or a local model. Risky permissions stay off until you say yes. Works on Windows, macOS and Linux. Open ALEX."></picture></a><a href="https://github.com/sakshamXcode/alex"><picture><source media="(max-width: 767px) and (prefers-reduced-motion: reduce)" srcset="assets/alex-phone-still.webp"><source media="(max-width: 767px)" srcset="assets/alex-phone.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/alex-still.webp"><img src="assets/alex.webp" width="100%" align="top" alt="The toy shouts Hey ALEX, and a small computer flies at you until its screen fills the window. It says: ALEX. A helper that lives on your PC. Talk or type. It asks before it does anything risky."></picture></a><picture><img src="assets/gap.svg" width="100%" align="top" alt=""></picture><picture><img src="assets/gap.svg" width="100%" align="top" alt=""></picture></div><div id="troupe"><a href="https://github.com/sakshamXcode/troupe-lite"><picture><source media="(max-width: 767px)" srcset="assets/card-troupe-phone.svg"><img src="assets/card-troupe.svg" width="100%" align="top" alt="Troupe Lite, house rules for AI coders. Use it when your AI coder says done, and it is not. It makes the AI plan, build, test and show proof before it says done, gives small jobs to small models and hard jobs to big ones, and in Claude Code it stops commits and pushes you never asked for. Works with Claude Code, Codex and Gemini CLI. Open Troupe Lite."></picture></a><a href="https://github.com/sakshamXcode/troupe-lite"><picture><source media="(max-width: 767px) and (prefers-reduced-motion: reduce)" srcset="assets/troupe-phone-still.webp"><source media="(max-width: 767px)" srcset="assets/troupe-phone.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/troupe-still.webp"><img src="assets/troupe.webp" width="100%" align="top" alt="The toy splits into five and all of them throw a memory stick: plan, scout, build, test, review. A sign lands on top: Troupe Lite. One AI coder that plans, builds and tests like a team of five."></picture></a><picture><img src="assets/gap.svg" width="100%" align="top" alt=""></picture><picture><img src="assets/gap.svg" width="100%" align="top" alt=""></picture></div><div id="train"><a href="https://train-ai-coach.vercel.app"><picture><source media="(max-width: 767px)" srcset="assets/card-train-phone.svg"><img src="assets/card-train.svg" width="100%" align="top" alt="trAIn, a career coach that is always free to talk. Use it when an interview is coming and there is nobody to practise with. Mock interviews with instant feedback, resume and cover letters, coding questions, and salaries and skills in demand in your field. Runs in the browser. Try it live, or click the toy for the code."></picture></a><a href="https://github.com/sakshamXcode/trAIn-AI-Career-Coach"><picture><source media="(max-width: 767px) and (prefers-reduced-motion: reduce)" srcset="assets/train-phone-still.webp"><source media="(max-width: 767px)" srcset="assets/train-phone.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/train-still.webp"><img src="assets/train.webp" width="100%" align="top" alt="The toy charges a ball of energy that turns into a train and runs straight at you. Its front says: trAIn. Practise the interview with an AI coach before the real one."></picture></a><picture><img src="assets/gap.svg" width="100%" align="top" alt=""></picture><picture><img src="assets/gap.svg" width="100%" align="top" alt=""></picture></div><a href="https://your-goldfish.vercel.app"><picture><source media="(max-width: 767px)" srcset="assets/mini-goldfish-phone.svg"><img src="assets/mini-goldfish.svg" width="50%" align="top" alt="Your Goldfish: couples catch date ideas before they swim away. Open it live."></picture></a><a href="https://the-saksham-world.vercel.app"><picture><source media="(max-width: 767px)" srcset="assets/mini-world-phone.svg"><img src="assets/mini-world.svg" width="50%" align="top" alt="The Saksham World: my portfolio, hosted by a robot who gets sleepy at night. Open it live."></picture></a><picture><img src="assets/gap.svg" width="100%" align="top" alt=""></picture><picture><source media="(max-width: 767px)" srcset="assets/stack-phone.svg"><img src="assets/stack.svg" width="100%" align="top" alt="What I build with. AI: Claude, OpenAI and Gemini APIs, RAG, evals, MCP. Backend: Python, FastAPI, Celery, Redis, MongoDB, MySQL. Frontend: React, Next.js, TypeScript, Redux, Tailwind. Basics: Java, C++, Git, Linux, Playwright."></picture><picture><img src="assets/gap.svg" width="100%" align="top" alt=""></picture><picture><img src="assets/gap.svg" width="100%" align="top" alt=""></picture><picture><source media="(max-width: 767px) and (prefers-reduced-motion: reduce)" srcset="assets/end-phone-still.webp"><source media="(max-width: 767px)" srcset="assets/end-phone.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/end-still.webp"><img src="assets/end.webp" width="100%" align="top" alt="That is the lot. Say hi. The toy dances across the bottom and moonwalks back."></picture><picture><img src="assets/gap.svg" width="100%" align="top" alt=""></picture><a href="https://www.linkedin.com/in/saksham-singh-a00158272/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/key-linkedin-still.webp"><img src="assets/key-linkedin.webp" width="27.32%" align="top" alt="LinkedIn"></picture></a><a href="mailto:sakshamsingh4848@gmail.com"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/key-email-still.webp"><img src="assets/key-email.webp" width="22.66%" align="top" alt="Email me"></picture></a><a href="https://instagram.com/mera_sakshu_sakshu"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/key-instagram-still.webp"><img src="assets/key-instagram.webp" width="22.66%" align="top" alt="Instagram"></picture></a><a href="https://x.com/SakshamSin70723"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/key-x-still.webp"><img src="assets/key-x.webp" width="27.32%" align="top" alt="X"></picture></a></div>
