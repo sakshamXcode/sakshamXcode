@@ -4,7 +4,7 @@
 
 **Saksham Singh**, full-stack and AI developer. I build AI tools that people can use on their own.
 
-- **[Forge](https://github.com/sakshamXcode/forge)** teaches you to code by letting you write the code. You name a project, the AI works out how many days that needs (7 to 365, and you can change it), and every day you learn three basics, write one real part of the project yourself, and take a test. Real checks run on your code; only when they pass does the next day open. For people who let AI write everything and want to understand it again.
+- **[Forge](https://github.com/sakshamXcode/forge)** teaches you to code by letting you write the code. You name a project, the AI works out how many days that needs (7 to 365, and you can change it), and every day you learn three basics, write one real part of the project yourself, and take a test. The editor, the terminal and the mentor stand right next to the lesson. Real checks run on your code; only when they pass does the next day open. For people who let AI write everything and want to understand it again.
 - **[ALEX](https://github.com/sakshamXcode/alex)** is a local AI assistant for your desk, by voice or typing. For people whose AI tools are spread over too many tabs.
 - **[Troupe Lite](https://github.com/sakshamXcode/troupe-lite)** gives AI coding agents rules: plan, build, test, show proof. For people who are tired of "done" that is not done.
 - **[trAIn](https://github.com/sakshamXcode/trAIn-AI-Career-Coach)** helps you get solid in one field instead of knowing a bit of everything. You pick the field, it shows what that field pays and asks for, tests you on it, tells you what to work on next, and helps with the resume and the letter ([live](https://train-ai-coach.vercel.app)).
@@ -26,6 +26,7 @@
 <ul><li><b>Real tests</b> instead of asking the AI if the code is right: a test gives the same answer twice, and it cannot be talked round. <i>The price:</i> Somebody has to trust the tests. So before a code question is used, its solution must pass and its starting code must fail.</li>
 <li><b>Plain JSON files</b> instead of a database: there is one learner on one computer, and files can be read, copied and repaired by hand. <i>The price:</i> No queries, and a half-written file would be a disaster. So every save goes to a new file first and then takes the old one's place.</li>
 <li><b>Lessons written a few days ahead</b> instead of all lessons on day one: writing them all at once uses up the AI limit, and the plan can still change. <i>The price:</i> It depends on the AI being available. Eight days are kept ready, so a bad day does not stop you.</li>
+<li><b>VS Code's editor inside the page</b> instead of a link to your own editor: the step, the lesson, the code and the mentor are in one place, and the mentor knows which line you mean. <i>The price:</i> A file can change in two places at once. So every save says which version it started from, and Forge asks when they differ.</li>
 <li><b>Node without a web framework</b> instead of Express or Next.js: it is a small program for one computer, and every package is one more thing to keep safe. <i>The price:</i> Routing and the security checks are written by hand, and they need their own tests.</li>
 </ul>
 
